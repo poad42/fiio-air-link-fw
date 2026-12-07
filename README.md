@@ -111,6 +111,8 @@ running FiiO Control ≥ 4.6.0 and let the app OTA it to 2.3.0.
 | `scripts/hydra_isp.py` | Hydra ISP protocol probe (PDU builder from HydProtocols.dll RE) |
 | `guest/` | Windows guest helpers (VNC control scripts used for the VM) |
 | `docs/PROTOCOL.md` | reverse-engineered protocol notes |
+| `docs/GUEST_VM.md` | Windows VM (dockurr/windows) + VNC control + file transfer |
+| `docs/HOST_OPS.md` | Linux host USB/IP operations cheat sheet |
 
 ## Notes
 
