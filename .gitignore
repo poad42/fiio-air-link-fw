@@ -1,0 +1,11 @@
+*.ko
+*.sys
+*.exe
+*.zip
+*.pcap
+*.png
+*.jpg
+*.bin
+*.xuv
+*.img
+__pycache__/
